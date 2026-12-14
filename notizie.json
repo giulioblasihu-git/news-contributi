@@ -1,0 +1,50 @@
+// =====================================================================
+// NOTIZIE DEL SITO CONTRIBUTI (sezione "Ultimi aggiornamenti" della home)
+// =====================================================================
+//
+// Ogni notizia è un blocco { ... } dentro le parentesi quadre.
+// Per aggiungerne una, copia un blocco esistente e cambia i valori.
+// L'ordine nel file non conta: il sito le ordina per data, dalla più recente.
+// In home compaiono solo le 3 più recenti.
+//
+// Campi:
+//   "data"    obbligatorio  data della notizia nel formato "AAAA-MM-GG", es. "2026-11-19"
+//   "fonte"   obbligatorio  "Ministero" oppure "Mlol" (esattamente così): decide l'etichetta
+//   "titolo"  obbligatorio  una riga, senza punto finale
+//   "testo"   obbligatorio  una o due frasi, testo semplice (niente HTML)
+//   "url"     facoltativo   link alla fonte ufficiale, aperto in una nuova scheda;
+//                           consigliato per le notizie del Ministero. Senza link: null
+//
+// Attenzione:
+//   - i testi vanno tra virgolette doppie "..."; l'apostrofo ' si può usare liberamente
+//   - se nel testo serve una virgoletta doppia, scrivila come \"
+//   - tra un blocco e l'altro ci vuole la virgola
+//   - le righe che iniziano con // sono note e vengono ignorate
+//
+// Le modifiche si vedono entro un'ora, senza riavviare il sito.
+// Se in appsettings è impostato News:Url, il sito legge il file da quell'indirizzo
+// e usa questo solo quando l'indirizzo non risponde.
+// =====================================================================
+[
+  {
+    "data": "2026-11-26",
+    "fonte": "Ministero",
+    "titolo": "Confermati i 45 milioni per le biblioteche",
+    "testo": "La Camera ha approvato in via definitiva la conversione del decreto Scuola: l'aumento del fondo per il 2026 è legge. Criteri e modalità di accesso arriveranno con il decreto del Ministero.",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26A06314/sg"
+  },
+  {
+    "data": "2026-11-19",
+    "fonte": "Ministero",
+    "titolo": "45 milioni in più per i libri delle biblioteche",
+    "testo": "Il Senato ha approvato l'emendamento al decreto Scuola che aumenta di 45 milioni per il 2026 il fondo per l'editoria libraria, per l'acquisto di libri e pubblicazioni seriali.",
+    "url": "https://cultura.gov.it/comunicato/29527"
+  },
+  {
+    "data": "2026-04-10",
+    "fonte": "Ministero",
+    "titolo": "Il fondo per le biblioteche sostiene il mercato del libro",
+    "testo": "Nel primo trimestre 2026 le vendite di libri sono cresciute del 3,4% in valore. Il Ministero lo attribuisce ai primi effetti del fondo da 60 milioni della tornata 2025-2026.",
+    "url": "https://cultura.gov.it/comunicato/28920"
+  }
+]
